@@ -5,8 +5,9 @@ Stata Journal，主页网址为：https://github.com/Stata101/sj1
 
 ## 📌 简介
 
+计量经济网www.aistata.cn
 
-
+数量经济学微信公众号发布的最新SSC外部命令程序，`sj1`可以实现在线查看/浏览Stata Journal 期刊论文，查看PDF 以及对应Link 等。
 
 
 ---
